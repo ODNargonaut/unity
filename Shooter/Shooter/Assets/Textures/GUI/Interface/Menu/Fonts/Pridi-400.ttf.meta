@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: 915551d16a864604cbfd5edd19db2899
+timeCreated: 1679014529
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Pridi
+  fontNames:
+  - Pridi
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0229180143c62b743a2544a7796265e7, type: 3}
+  - {fileID: 12800000, guid: 799164218a5877d4cbe4fa8fbe7fa606, type: 3}
+  - {fileID: 12800000, guid: 0c4a4d9117a3fb048a78d74861f439a2, type: 3}
+  - {fileID: 12800000, guid: dffd78b565f00fc42a7e934330315323, type: 3}
+  - {fileID: 12800000, guid: 10899f7dd02683f41889dc3b67ecb2ac, type: 3}
+  - {fileID: 12800000, guid: 2914b02e8dc24724da3ad593ab2d09dd, type: 3}
+  - {fileID: 12800000, guid: 2d25cf2f0b8d46646b681d41b8e174d0, type: 3}
+  - {fileID: 12800000, guid: 7d6711af40d985543877d871aff8e35c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
